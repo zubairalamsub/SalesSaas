@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/SalesSaas.Api/SalesSaas.Api.csproj" />
+    <Project Path="src/SalesSaas.Application/SalesSaas.Application.csproj" />
+    <Project Path="src/SalesSaas.Domain/SalesSaas.Domain.csproj" />
+    <Project Path="src/SalesSaas.Infrastructure/SalesSaas.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SalesSaas.Api.IntegrationTests/SalesSaas.Api.IntegrationTests.csproj" />
+    <Project Path="tests/SalesSaas.Application.Tests/SalesSaas.Application.Tests.csproj" />
+    <Project Path="tests/SalesSaas.Domain.Tests/SalesSaas.Domain.Tests.csproj" />
+  </Folder>
+</Solution>

@@ -1,0 +1,21 @@
+import { chromium } from 'playwright';
+const browser = await chromium.launch({ headless: true });
+const page = await browser.newPage();
+page.on('pageerror', e => console.log('[pageerror]', e.message));
+page.on('console', m => { if (m.type() === 'error' || m.type() === 'warn') console.log('[console]', m.type(), m.text()); });
+
+await page.goto('http://localhost:4200/login');
+await page.fill('input[name="email"]', 'owner@acme.test');
+await page.fill('input[name="password"]', 'Demo1234!');
+await page.fill('input[name="subdomain"]', 'acme');
+await page.click('button[type="submit"]');
+await page.waitForURL(/\/dashboard/);
+await page.goto('http://localhost:4200/admin/settings');
+await page.waitForTimeout(2000);
+const html = await page.content();
+console.log('h1 text:', await page.locator('h1').allInnerTexts());
+console.log('.side-nav count:', await page.locator('.side-nav').count());
+console.log('.side-nav a count:', await page.locator('.side-nav a').count());
+console.log('Any button on page:', await page.locator('button').allInnerTexts());
+await page.screenshot({ path: 'debug-settings.png', fullPage: true });
+await browser.close();

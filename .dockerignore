@@ -1,0 +1,16 @@
+**/bin
+**/obj
+**/node_modules
+**/dist
+**/.vs
+**/.vscode
+**/.idea
+**/*.user
+**/*.suo
+**/*.log
+**/logs
+**/.git
+**/.gitignore
+src/SalesSaas.Web
+tests/**/bin
+tests/**/obj

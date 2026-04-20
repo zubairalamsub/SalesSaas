@@ -1,0 +1,19 @@
+{
+  "name": "@scripts/salesssas",
+  "version": "1.0.0",
+  "description": "Multi-tenant Sales & Inventory SaaS platform. ASP.NET Core 9 API, PostgreSQL 16 (with RLS), Angular 18 SPA, Redis.",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "playwright": "^1.59.1"
+  }
+}

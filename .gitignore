@@ -1,0 +1,47 @@
+# ---- .NET ----
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.pdb
+logs/
+
+# ---- Node / Angular ----
+node_modules/
+dist/
+.angular/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp.*
+
+# ---- Environment / secrets ----
+*.env
+.env.*
+!.env.example
+appsettings.Development.json
+
+# ---- Docker ----
+docker-data/
+
+# ---- IDE ----
+.idea/
+.vscode/
+*.swp
+
+# ---- OS ----
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# ---- Build artifacts / debug output (this repo) ----
+*.png
+!docs/**/*.png
+debug-*.log
+debug-settings-stdout.log
+test-*.log
+*.trx
+
+# ---- Claude working files ----
+.claude/
